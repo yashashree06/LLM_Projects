@@ -21,4 +21,4 @@ First notebook in my LLM engineering learning journey. Covers the basics of talk
 ## Notes
 
 - The Ollama server must be running locally (ollama serve) before executing the local-inference cells.
-- This notebook is exploratory / learning-focused — prompts and outputs are experimental rather than production code.
+- This notebook is exploratory / learning-focused prompts and outputs are experimental rather than production code.
