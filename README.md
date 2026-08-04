@@ -14,7 +14,7 @@ First notebook in my LLM engineering learning journey. Covers the basics of talk
 ## Requirements
 
 - Python 3.x
-- openAI Python SDK
+- openai Python SDK
 - python-dotenv
 - Ollama installed locally, with the `llama3.2` model pulled (ollama pull llama3.2`)
 
